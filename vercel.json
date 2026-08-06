@@ -1,6 +1,6 @@
 {
   "version": 2,
   "routes": [
-      {"src": "/(.*)","dest": "https://ziyou003-rustfs-huggingface.hf.space/$1"}
+      {"src": "/(.*)","dest": "http://162.35.188.114:20032//$1"}
   ]
 }
