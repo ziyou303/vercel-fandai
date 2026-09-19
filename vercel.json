@@ -1,6 +1,6 @@
 {
   "version": 2,
   "routes": [
-      {"src": "/(.*)","dest": "https://komari.1011303.xyz//$1"}
+      {"src": "/(.*)","dest": "https://k.1011303.xyz//$1"}
   ]
 }
