@@ -1,6 +1,6 @@
 {
   "version": 2,
   "routes": [
-      {"src": "/(.*)","dest": "https://k.1011303.xyz//$1"}
+      {"src": "/(.*)","dest": "https://pan.135153.xyz//$1"}
   ]
 }
